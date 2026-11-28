@@ -4,7 +4,7 @@ int main()
 {
     int matrix[5][5];
     int rowIndexOfSingleNumber, colIndexOfSingleNumber;
-
+    // bool isBreak = false;
     for (int i = 0; i < 5; i++)
     {
         for (int j = 0; j < 5; j++)
@@ -16,12 +16,15 @@ int main()
             {
                 rowIndexOfSingleNumber = i;
                 colIndexOfSingleNumber = j;
+                // isBreak = true;
+                // break;
             }
         }
+        // if (isBreak)
+        //     break;
     }
 
-    std::cout << "Row : " << rowIndexOfSingleNumber << "   ---  Col : " << colIndexOfSingleNumber << std::endl;
+    std::cout << abs(2 - rowIndexOfSingleNumber) + abs(2 - colIndexOfSingleNumber);
 
-    // Not Solved Yet
     return 0;
 }
